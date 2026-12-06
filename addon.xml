@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="context.kanso" version="1.0.0" name="Kanso - Context Menu" provider-name="Kanso-Project">
+<addon id="context.kanso" version="1.0.0" name="Kanso - Context Menu" provider-name="Kanso Project">
   <requires>
      <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -83,7 +83,7 @@
     <summary lang="en">Kanso - Global Context Menu Items</summary>
     <description lang="en">Adds Global Contextual Menu Items for Kanso menu items throughout Kodi</description>
     <platform>all</platform>
-    <license>GPL-3.0</license>
+    <license>GPL-3.0-or-later</license>
     <forum></forum>
     <website>https://kanso-project.github.io/</website>
     <source>https://github.com/Kanso-Project/context.kanso</source>
