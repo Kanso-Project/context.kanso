@@ -26,7 +26,7 @@ TARGET_ROOT = "/mnt/sharedroot/projects/Kanso-Project/context.kanso"
 COLOURED_ADDON_ID = "resource.images.animestudio.coloured"
 WHITE_ADDON_ID = "resource.images.animestudio.white"
 
-USER_AGENT = "KansoLogoHarvester/1.0 (contact@iamrp.dev; Kodi Anime Addon Ecosystem)"
+USER_AGENT = "KansoLogoHarvester/1.0 (kanso-project@users.noreply.github.com; Kodi Anime Addon Ecosystem)"
 
 # Core Anime Studios mapped to their definitive file on Wikimedia Commons or Wikipedia
 STUDIO_LOGO_MAP = {
@@ -279,7 +279,7 @@ def create_package_skeleton(addon_id: str, is_white: bool):
     desc_text = f"{variant_name} studio logos and production company icons for anime media in Kodi."
 
     addon_xml = f"""<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="{addon_id}" name="Anime Studio Icons - {variant_name}" version="0.0.2" provider-name="RPDev">
+<addon id="{addon_id}" name="Anime Studio Icons - {variant_name}" version="0.0.2" provider-name="Kanso Project">
 	<extension point="kodi.resource.images" compile="false" type="studios" />
 	<requires>
 		<import addon="kodi.resource" version="1.0.0"/>
