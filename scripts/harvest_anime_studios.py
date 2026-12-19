@@ -22,7 +22,10 @@ import urllib.parse
 import urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
-TARGET_ROOT = "/mnt/sharedroot/projects/Kanso-Project/context.kanso"
+TARGET_ROOT = os.environ.get(
+    "KANSO_CONTEXT_ROOT",
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+)
 COLOURED_ADDON_ID = "resource.images.animestudio.coloured"
 WHITE_ADDON_ID = "resource.images.animestudio.white"
 
