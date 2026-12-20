@@ -411,12 +411,7 @@ def main():
             wh_img.save(wh_target, "PNG", optimize=True)
             print(f"  ✓ Generated {synth_name}.png")
 
-            # Also save uppercase / variant alias if applicable
-            upper_alias = synth_name.upper()
-            if upper_alias != synth_name:
-                col_img.save(os.path.join(coloured_res, f"{upper_alias}.png"), "PNG", optimize=True)
-                wh_img.save(os.path.join(white_res, f"{upper_alias}.png"), "PNG", optimize=True)
-                print(f"    ↳ Linked alias: {upper_alias}.png")
+            # Do not write case-variant duplicates (breaks case-insensitive Windows/macOS checkouts)
             successful += 1
         except Exception as e:
             print(f"  [✗] Error generating synthetic logo for {synth_name}: {e}")
